@@ -35,3 +35,23 @@
   .foot { gap: 20px; }
   .foot > strong { grid-column: 1 / -1; }
 }
+
+.collection { margin-block: clamp(32px, 5vw, 72px); }
+.collection h2 { margin: 0 0 16px; font-size: clamp(1.45rem, 3vw, 2rem); letter-spacing: -.035em; }
+.catalog { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit,minmax(min(100%,240px),1fr)); }
+.catalog > * { min-width: 0; border: 1px solid var(--line); background: white; border-radius: 16px; overflow: hidden; box-shadow: var(--shadow); padding: 18px; }
+.catalog h3 { margin: 8px 0; font-size: 1.03rem; line-height: 1.35; }
+.catalog p, .catalog blockquote { margin: 10px 0; }
+.catalog img { width: 100%; aspect-ratio: 16/9; object-fit: cover; display: block; border-radius: 9px; }
+.campaign img, .logos img { object-fit: contain; }
+.campaign img { aspect-ratio: 1300/480; margin-bottom: 10px; }
+.about-college img { float: left; width: min(36%,180px); aspect-ratio: 4/5; margin: 0 16px 8px 0; }
+.about-college small { display: block; }
+.logos img { height: 85px; }
+.catalog .actions { display: flex; flex-wrap: wrap; gap: 8px 16px; color: var(--wine); font-size: .86rem; font-weight: 650; }
+.official { border-top: 1px solid #fff4; margin-top: 20px; padding-top: 16px; font-size: .9rem; }
+.official a { display: inline-block; margin: 6px 16px 2px 0; text-decoration: underline; }
+.columns { display: block; }
+.columns .panel { grid-template-columns: repeat(3,1fr); gap: 16px; }
+.columns .entry { border: 0; }
+@media(max-width:720px) { .columns .panel { grid-template-columns: 1fr; gap: 0; } .columns .entry+.entry { border-top: 1px solid var(--line); } }
